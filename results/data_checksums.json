@@ -1,0 +1,9 @@
+{
+  "train.zip": "e996c8466f2d0dc7116daa71485cc90c31fcfac6345a5bb33165026478b642e9",
+  "hidden_test.csv": "c75e817bfefcabd2bacdefd9e1c74dbd829d24543646bf0b85ef8fbf5c06f069",
+  "leaderboard_test_features.csv": "4688d93728feab7e86855b9315ddfc8b498387927954235f7dbbfa2216550781",
+  "leaderboard_test_target.csv": "4fe5e59809d98eb9b8b0a3836776bd52e5c7e63ffefa31476fa17011a27ef382",
+  "penalty_matrix.npy": "c312481af94d3557616b7ed79b5d1a12afee380fd471188785ab31874f159d43",
+  "lithology_scoring_matrix_cost_function.xlsx": "23c1bcec3454e2620aaa76ed145fa5363015afa4ccafabfb0bece64f18b3735d",
+  "train.csv": "f72eaa9d4d30b0990b553333baaac7d129f2a2c5bce96fd580b31592658641da"
+}
