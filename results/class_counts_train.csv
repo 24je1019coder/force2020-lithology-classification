@@ -1,0 +1,13 @@
+code,samples,lithology,percent,wells_present
+65000,720803,Shale,61.58,98
+30000,168937,Sandstone,14.43,98
+65030,150455,Sandstone/Shale,12.85,97
+70000,56320,Limestone,4.81,94
+80000,33329,Marl,2.85,73
+99000,15245,Tuff,1.3,55
+70032,10513,Chalk,0.9,11
+88000,8213,Halite,0.7,3
+90000,3820,Coal,0.33,51
+74000,1688,Dolomite,0.14,37
+86000,1085,Anhydrite,0.09,6
+93000,103,Basement,0.01,1
