@@ -1,0 +1,13 @@
+# Pinned versions used to produce results/ (Python 3.12)
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+lightgbm==4.7.0
+joblib==1.6.0
+lasio==0.34
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl==3.1.5
+jupyter==1.1.1
+nbconvert==7.17.2
+pytest==9.2.0
