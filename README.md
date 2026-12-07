@@ -233,6 +233,11 @@ python src/evaluate.py      # test-well metrics and figures -> results/
 python src/report.py        # refresh the README tables from results/
 ```
 
+**Reproducibility check.** A fresh clone run through all the steps above reproduced the cleaning report, data
+checksums, every test-set metric and the per-class/confusion tables exactly, and the Random Forest CV exactly.
+LightGBM CV scores moved in the third decimal place on 2 of 5 folds (multi-threaded floating-point summation
+in LightGBM is not bit-for-bit deterministic); this did not change which model was selected.
+
 ### CLI
 
 ```bash
