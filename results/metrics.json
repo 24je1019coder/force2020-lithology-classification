@@ -1,0 +1,106 @@
+{
+  "selected_model": "random_forest",
+  "selection": "chosen on cross-validation, not on test wells",
+  "train_wells": 98,
+  "test_sets": {
+    "hidden_test": {
+      "wells": 10,
+      "samples": 122397,
+      "models": {
+        "random_forest": {
+          "accuracy": 0.7765223003831794,
+          "macro_f1": 0.47552355653460787,
+          "penalty_score": -0.5846252359126449
+        },
+        "lightgbm": {
+          "accuracy": 0.7813263396978685,
+          "macro_f1": 0.5096329393498638,
+          "penalty_score": -0.5643847479921894
+        }
+      }
+    },
+    "leaderboard_test": {
+      "wells": 10,
+      "samples": 136786,
+      "models": {
+        "random_forest": {
+          "accuracy": 0.7897957393300484,
+          "macro_f1": 0.34020528703052316,
+          "penalty_score": -0.5420858128755867
+        },
+        "lightgbm": {
+          "accuracy": 0.7544997295044814,
+          "macro_f1": 0.43749068165428184,
+          "penalty_score": -0.6160544573275043
+        }
+      }
+    }
+  },
+  "plotted_well": {
+    "well": "17/4-1",
+    "accuracy": 0.6975276475015922,
+    "macro_f1": 0.3449970498764103,
+    "penalty_score": -0.9284566614556192
+  },
+  "per_well_hidden_test": {
+    "15/9-23": {
+      "accuracy": 0.801048540178975,
+      "macro_f1": 0.4269580029477601,
+      "penalty_score": -0.4507592877158095
+    },
+    "16/2-7": {
+      "accuracy": 0.7496362235727125,
+      "macro_f1": 0.5344779431934905,
+      "penalty_score": -0.7043460583754173
+    },
+    "16/7-6": {
+      "accuracy": 0.689297593425944,
+      "macro_f1": 0.21006927636229572,
+      "penalty_score": -0.5962996478184308
+    },
+    "17/4-1": {
+      "accuracy": 0.6975276475015922,
+      "macro_f1": 0.3449970498764103,
+      "penalty_score": -0.9284566614556192
+    },
+    "25/10-9": {
+      "accuracy": 0.7787356321839081,
+      "macro_f1": 0.33485726966481594,
+      "penalty_score": -0.6303299962921765
+    },
+    "31/2-10": {
+      "accuracy": 0.885420126203919,
+      "macro_f1": 0.4499957784094652,
+      "penalty_score": -0.32375733421897485
+    },
+    "31/2-21 S": {
+      "accuracy": 0.7985969387755102,
+      "macro_f1": 0.5850820243403725,
+      "penalty_score": -0.5196109693877551
+    },
+    "34/3-2 S": {
+      "accuracy": 0.8930910281597905,
+      "macro_f1": 0.4150961666410684,
+      "penalty_score": -0.27306401440733463
+    },
+    "35/11-5": {
+      "accuracy": 0.7376874652842066,
+      "macro_f1": 0.31416050156519215,
+      "penalty_score": -0.6508401221995926
+    },
+    "35/9-7": {
+      "accuracy": 0.8264493771658705,
+      "macro_f1": 0.44775989098790386,
+      "penalty_score": -0.4697246417533015
+    }
+  },
+  "competition_comparison": {
+    "source": "https://github.com/bolgebrygg/Force-2020-Machine-Learning-competition (readme, 'Results of final scoring', 13 teams scored on the hidden test set)",
+    "winner_final_score": -0.469,
+    "median_final_score": -0.5091,
+    "last_final_score": -0.9441,
+    "our_hidden_test_score": -0.5846252359126449,
+    "teams_scoring_better_than_us": 12,
+    "teams_scored": 13
+  }
+}

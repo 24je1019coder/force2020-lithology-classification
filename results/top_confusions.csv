@@ -1,0 +1,13 @@
+true,predicted,samples,share_of_true_class,share_of_all_errors
+Sandstone/Shale,Shale,7833,0.6377,0.2864
+Marl,Shale,2473,0.5626,0.0904
+Sandstone,Shale,1931,0.1375,0.0706
+Limestone,Shale,1714,0.2047,0.0627
+Chalk,Limestone,1557,0.536,0.0569
+Sandstone/Shale,Sandstone,1377,0.1121,0.0503
+Shale,Sandstone/Shale,1074,0.015,0.0393
+Limestone,Sandstone,1049,0.1253,0.0384
+Sandstone,Marl,935,0.0666,0.0342
+Sandstone,Sandstone/Shale,918,0.0654,0.0336
+Marl,Limestone,869,0.1977,0.0318
+Tuff,Shale,750,0.797,0.0274
