@@ -1,0 +1,100 @@
+{
+  "rows": 1170511,
+  "wells": 98,
+  "rules": {
+    "GR: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "RHOB: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "NPHI: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "DTC: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "PEF: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "CALI: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "RDEP: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "RMED: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "SP: null sentinel": {
+      "samples_set_to_nan": 402,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "DRHO: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "BS: null sentinel": {
+      "samples_set_to_nan": 0,
+      "rule": "value in [-999.0, -999.25, -999.9, -9999.0]"
+    },
+    "GR: range": {
+      "samples_set_to_nan": 72,
+      "rule": "keep [0.0, 500.0]",
+      "reason": "GR is a count rate >= 0; >500 API exceeds even very hot organic shales"
+    },
+    "RHOB: range": {
+      "samples_set_to_nan": 54,
+      "rule": "keep [1.0, 3.2]",
+      "reason": "bulk density below fresh water (1.0) or above common heavy minerals (~3.2 g/cc)"
+    },
+    "NPHI: range": {
+      "samples_set_to_nan": 0,
+      "rule": "keep [-0.05, 1.0]",
+      "reason": "neutron porosity is a fraction; small negatives allowed for matrix-scale noise"
+    },
+    "DTC: range": {
+      "samples_set_to_nan": 232,
+      "rule": "keep [40.0, 240.0]",
+      "reason": "compressional slowness between fast dolomite (~43) and fluid (~190-240 us/ft)"
+    },
+    "PEF: range": {
+      "samples_set_to_nan": 59075,
+      "rule": "keep [0.0, 10.0]",
+      "reason": "rock-forming minerals are 1.8-5.1 b/e; >10 means barite mud or tool error"
+    },
+    "CALI: range": {
+      "samples_set_to_nan": 880,
+      "rule": "keep [4.0, 30.0]",
+      "reason": "hole diameter below 4 in or above 30 in is not a real caliper reading"
+    },
+    "RDEP: range": {
+      "samples_set_to_nan": 0,
+      "rule": "keep (0.0, 2000.0]",
+      "reason": "resistivity must be > 0; tools saturate near 2000 ohm.m"
+    },
+    "RMED: range": {
+      "samples_set_to_nan": 7,
+      "rule": "keep (0.0, 2000.0]",
+      "reason": "resistivity must be > 0; tools saturate near 2000 ohm.m"
+    },
+    "DRHO: range": {
+      "samples_set_to_nan": 8366,
+      "rule": "keep [-1.0, 1.0]",
+      "reason": "density correction beyond +-1 g/cc means the density reading is not valid"
+    },
+    "BS: range": {
+      "samples_set_to_nan": 0,
+      "rule": "keep [4.0, 36.0]",
+      "reason": "bit sizes used offshore are 6-26 in"
+    }
+  }
+}

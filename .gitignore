@@ -20,3 +20,6 @@ htmlcov/
 Thumbs.db
 .vscode/
 .idea/
+
+# Trained models are produced by src/train.py
+models/
