@@ -1,0 +1,124 @@
+{
+  "n_folds": 5,
+  "split": "GroupKFold by WELL on 98 training wells",
+  "selected_model": "random_forest",
+  "selection_rule": "highest mean CV penalty score",
+  "models": {
+    "random_forest": {
+      "folds": [
+        {
+          "accuracy": 0.7638513252453443,
+          "macro_f1": 0.41085283234562414,
+          "penalty_score": -0.644828774180254,
+          "fold": 0,
+          "n_val_wells": 19,
+          "n_val_samples": 232938
+        },
+        {
+          "accuracy": 0.65622532358293,
+          "macro_f1": 0.2819735727632322,
+          "penalty_score": -0.890145955642531,
+          "fold": 1,
+          "n_val_wells": 19,
+          "n_val_samples": 233016
+        },
+        {
+          "accuracy": 0.7250061797321832,
+          "macro_f1": 0.37576420424117224,
+          "penalty_score": -0.7361366232238598,
+          "fold": 2,
+          "n_val_wells": 20,
+          "n_val_samples": 234638
+        },
+        {
+          "accuracy": 0.7013397548533673,
+          "macro_f1": 0.28878005534983786,
+          "penalty_score": -0.7607560106023153,
+          "fold": 3,
+          "n_val_wells": 20,
+          "n_val_samples": 235043
+        },
+        {
+          "accuracy": 0.7310623477920264,
+          "macro_f1": 0.38713730003417807,
+          "penalty_score": -0.7145727958582401,
+          "fold": 4,
+          "n_val_wells": 20,
+          "n_val_samples": 234876
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.7154969862411702,
+          "std": 0.03573347040641032
+        },
+        "macro_f1": {
+          "mean": 0.3489015929468089,
+          "std": 0.05313282302643013
+        },
+        "penalty_score": {
+          "mean": -0.74928803190144,
+          "std": 0.0803272219157811
+        }
+      }
+    },
+    "lightgbm": {
+      "folds": [
+        {
+          "accuracy": 0.7555143428723523,
+          "macro_f1": 0.3531560599210963,
+          "penalty_score": -0.6621590294413106,
+          "fold": 0,
+          "n_val_wells": 19,
+          "n_val_samples": 232938
+        },
+        {
+          "accuracy": 0.6332397775260068,
+          "macro_f1": 0.3090968969609658,
+          "penalty_score": -0.9459318244240739,
+          "fold": 1,
+          "n_val_wells": 19,
+          "n_val_samples": 233016
+        },
+        {
+          "accuracy": 0.7120202183789497,
+          "macro_f1": 0.32680438018643115,
+          "penalty_score": -0.767650593680478,
+          "fold": 2,
+          "n_val_wells": 20,
+          "n_val_samples": 234638
+        },
+        {
+          "accuracy": 0.6995188114515216,
+          "macro_f1": 0.31035798222220434,
+          "penalty_score": -0.7633225622545662,
+          "fold": 3,
+          "n_val_wells": 20,
+          "n_val_samples": 235043
+        },
+        {
+          "accuracy": 0.7213976736661046,
+          "macro_f1": 0.3488431568212275,
+          "penalty_score": -0.7329431274374564,
+          "fold": 4,
+          "n_val_wells": 20,
+          "n_val_samples": 234876
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.704338164778987,
+          "std": 0.04011794818206903
+        },
+        "macro_f1": {
+          "mean": 0.329651695222385,
+          "std": 0.018566753372654152
+        },
+        "penalty_score": {
+          "mean": -0.7744014274475769,
+          "std": 0.09371033950141981
+        }
+      }
+    }
+  }
+}
